@@ -1,0 +1,37 @@
+# Keys and secrets
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+.env.*
+.aws/
+credentials
+*credentials*.csv
+*accessKeys*.csv
+.vault_pass*
+
+# Terraform: state files can hold passwords
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Ansible
+*.retry
+
+# Backups and database dumps
+*.sql
+*.dump
+*.bak
+
+# Private planning notes and the answer key
+private/
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
